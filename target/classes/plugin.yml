@@ -1,0 +1,8 @@
+name: "BedWarsHelper"
+main: ru.ragnok123.bedWarsHelper.Main
+version: "1.0"
+api: ["1.0.0"]
+author: "Ragnok123"
+commands:
+ bwh:
+  description: "Create bedwars arena"
